@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+websockets
+mediapipe
+hsemotion
+hsemotion-onnx
+torch
+torchvision
+opencv-python-headless
+supabase
+python-multipart
+numpy
+onnxruntime
